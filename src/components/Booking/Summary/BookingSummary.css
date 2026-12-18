@@ -1,0 +1,80 @@
+.bookingSummary {
+    width: 100%;
+    height: fit-content;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 24px 20px;
+
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.bookingSummary h2 {
+    margin: 0 0 12px;
+
+    font-size: 1.4rem;
+    line-height: 1.4;
+    color: #1f2937;
+}
+
+.bookingSummary .serviceName {
+    margin: 0 0 12px;
+
+    font-size: 1.1rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    color: #374151;
+}
+
+.bookingSummary .duration {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.bookingSummary .price {
+    margin-top: 16px;
+
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #1f2937;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .bookingSummary {
+        padding: 22px 18px;
+    }
+
+    .bookingSummary h2 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .bookingSummary {
+        padding: 20px 16px;
+        border-radius: 10px;
+    }
+
+    .bookingSummary h2 {
+        font-size: 1.2rem;
+    }
+
+    .bookingSummary .serviceName {
+        font-size: 1rem;
+    }
+
+    .bookingSummary .duration {
+        font-size: 0.9rem;
+    }
+
+    .bookingSummary .price {
+        font-size: 1.1rem;
+        margin-top: 12px;
+    }
+}

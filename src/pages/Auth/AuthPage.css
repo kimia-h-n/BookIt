@@ -1,0 +1,147 @@
+.authPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    box-sizing: border-box;
+
+    padding: 30px 16px;
+
+    background: #f8fafc;
+}
+
+.authCard {
+    width: 100%;
+    max-width: 420px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 36px;
+
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.authLogo {
+    margin: 0 0 28px;
+
+    color: #4f46e5;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.authTabs {
+    display: flex;
+    gap: 4px;
+
+    padding: 4px;
+    margin-bottom: 28px;
+
+    background: #f1f5f9;
+    border-radius: 9px;
+}
+
+.authTabs button {
+    flex: 1;
+    min-width: 0;
+    min-height: 42px;
+    padding: 10px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: transparent;
+    color: #64748b;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.authTabs button.active {
+    background: #fff;
+    color: #4f46e5;
+    font-weight: 600;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.authTabs button:focus-visible,
+.authSwitch button:focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 3px;
+}
+
+.authSwitch {
+    margin-top: 24px;
+
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.authSwitch button {
+    margin-left: 5px;
+    padding: 0;
+
+    border: none;
+    background: none;
+
+    color: #4f46e5;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+/* Tablet and mobile */
+@media (max-width: 600px) {
+    .authPage {
+        padding: 24px 16px;
+    }
+
+    .authCard {
+        padding: 28px 22px;
+        border-radius: 14px;
+    }
+
+    .authLogo {
+        margin-bottom: 24px;
+        font-size: 27px;
+    }
+
+    .authTabs {
+        margin-bottom: 24px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .authPage {
+        padding: 18px 12px;
+    }
+
+    .authCard {
+        padding: 24px 16px;
+    }
+
+    .authLogo {
+        font-size: 25px;
+    }
+
+    .authTabs button {
+        padding: 9px 6px;
+        font-size: 13px;
+    }
+}

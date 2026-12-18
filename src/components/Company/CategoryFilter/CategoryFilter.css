@@ -1,0 +1,173 @@
+.cats {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 65px;
+}
+
+.cats .chip {
+    padding: 9px 18px;
+
+    background: #fff;
+    color: #55596b;
+
+    border: 1px solid var(--border);
+    border-radius: 99px;
+
+    font-family: inherit;
+    font-size: 0.9rem;
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.cats .chip:hover,
+.cats .chip.on {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.cats .chip:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+/* Section headings */
+
+.sectionEyebrow {
+    color: #5545df;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.sectionHeading h2 {
+    margin: 10px 0;
+
+    color: #20243a;
+    font-size: 29px;
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+}
+
+.sectionHeading p {
+    margin: 0;
+
+    color: #74798d;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Alternative category list */
+
+.categoryList {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+.categoryChip {
+    padding: 12px 20px;
+
+    border: 1px solid #e6e7ef;
+    border-radius: 30px;
+
+    background: #fff;
+    color: #55596b;
+
+    font-family: inherit;
+    font-size: 14px;
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.categoryChip:hover,
+.categoryChip.active {
+    border-color: #5545df;
+    background: #efedff;
+    color: #5545df;
+}
+
+.categoryChip:focus-visible {
+    outline: 2px solid #5545df;
+    outline-offset: 3px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .cats {
+        margin-bottom: 50px;
+    }
+
+    .sectionHeading h2 {
+        font-size: 26px;
+    }
+
+    .categoryList {
+        gap: 10px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .cats {
+        gap: 8px;
+        margin-bottom: 40px;
+    }
+
+    .cats .chip {
+        padding: 8px 14px;
+        font-size: 0.82rem;
+    }
+
+    .sectionEyebrow {
+        font-size: 11px;
+    }
+
+    .sectionHeading h2 {
+        font-size: 23px;
+    }
+
+    .sectionHeading p {
+        font-size: 14px;
+    }
+
+    .categoryList {
+        gap: 8px;
+        margin-top: 22px;
+    }
+
+    .categoryChip {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .cats .chip {
+        padding: 7px 11px;
+        font-size: 0.78rem;
+    }
+
+    .sectionHeading h2 {
+        font-size: 21px;
+    }
+}

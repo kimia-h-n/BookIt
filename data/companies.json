@@ -1,0 +1,172 @@
+{
+    "companies": [
+        {
+            "id": 1,
+            "name": "Rose Beauty Salon",
+            "cat": "Beauty & Salon",
+            "city": "New York",
+            "rate": 4.8,
+            "img": "https://images.unsplash.com/photo-1781450090585-1a511b7066d9",
+            "desc": "Professional hair, skin and nail services by experienced specialists.",
+            "services": [
+                {
+                    "id": 1,
+                    "name": "Haircut",
+                    "dur": 60,
+                    "price": 45
+                },
+                {
+                    "id": 2,
+                    "name": "Hair Coloring",
+                    "dur": 120,
+                    "price": 130
+                },
+                {
+                    "id": 3,
+                    "name": "Manicure",
+                    "dur": 45,
+                    "price": 30
+                }
+            ],
+            "imgCredit": "Barney Goodman"
+        },
+        {
+            "id": 2,
+            "name": "Bright Smile Dental Clinic",
+            "cat": "Clinics",
+            "city": "Chicago",
+            "rate": 4.6,
+            "img": "https://images.unsplash.com/photo-1777331903190-341a3dd0441b",
+            "desc": "A modern dental clinic with highly qualified dentists.",
+            "services": [
+                {
+                    "id": 1,
+                    "name": "Check-up & Consultation",
+                    "dur": 30,
+                    "price": 40
+                },
+                {
+                    "id": 2,
+                    "name": "Teeth Cleaning",
+                    "dur": 45,
+                    "price": 80
+                },
+                {
+                    "id": 3,
+                    "name": "Dental Filling",
+                    "dur": 60,
+                    "price": 150
+                }
+            ],
+            "imgCredit": "Harold Hisona"
+        },
+        {
+            "id": 3,
+            "name": "Armon Fitness Club",
+            "cat": "Fitness",
+            "city": "Los Angeles",
+            "rate": 4.5,
+            "img": "https://images.unsplash.com/photo-1778828494354-9b717d36dc99",
+            "desc": "Gym and group classes with professional trainers.",
+            "services": [
+                {
+                    "id": 1,
+                    "name": "Free Trial Session",
+                    "dur": 60,
+                    "price": 0
+                },
+                {
+                    "id": 2,
+                    "name": "Personal Training",
+                    "dur": 60,
+                    "price": 70
+                },
+                {
+                    "id": 3,
+                    "name": "Yoga Class",
+                    "dur": 90,
+                    "price": 25
+                }
+            ],
+            "imgCredit": "Salman Sidheek"
+        },
+        {
+            "id": 4,
+            "name": "Lingua Language School",
+            "cat": "Education",
+            "city": "Boston",
+            "rate": 4.7,
+            "img": "https://images.unsplash.com/photo-1758270705031-ebd46917a454",
+            "desc": "English and German courses for all levels.",
+            "services": [
+                {
+                    "id": 1,
+                    "name": "Placement Test",
+                    "dur": 30,
+                    "price": 0
+                },
+                {
+                    "id": 2,
+                    "name": "Private Lesson",
+                    "dur": 60,
+                    "price": 55
+                }
+            ],
+            "imgCredit": "Vitaly Gariev"
+        },
+        {
+            "id": 5,
+            "name": "Prime Auto Garage",
+            "cat": "Auto Services",
+            "city": "Houston",
+            "rate": 4.3,
+            "img": "https://images.unsplash.com/photo-1792793178803-455e5a544867",
+            "desc": "Repairs, scheduled maintenance and vehicle inspection.",
+            "services": [
+                {
+                    "id": 1,
+                    "name": "Full Service",
+                    "dur": 90,
+                    "price": 120
+                },
+                {
+                    "id": 2,
+                    "name": "Vehicle Inspection",
+                    "dur": 60,
+                    "price": 60
+                },
+                {
+                    "id": 3,
+                    "name": "Oil Change",
+                    "dur": 30,
+                    "price": 50
+                }
+            ],
+            "imgCredit": "Mustafa Sheikhmouss"
+        },
+        {
+            "id": 6,
+            "name": "Lotus Skin Clinic",
+            "cat": "Clinics",
+            "city": "Miami",
+            "rate": 4.9,
+            "img": "https://images.unsplash.com/photo-1782159981479-0fafb56d3cd6",
+            "desc": "Laser treatments, mesotherapy and skin care.",
+            "services": [
+                {
+                    "id": 1,
+                    "name": "Skin Consultation",
+                    "dur": 30,
+                    "price": 50
+                },
+                {
+                    "id": 2,
+                    "name": "Laser Hair Removal",
+                    "dur": 60,
+                    "price": 200
+                }
+            ],
+            "imgCredit": "Ernesto Samaniego"
+        }
+    ]
+}

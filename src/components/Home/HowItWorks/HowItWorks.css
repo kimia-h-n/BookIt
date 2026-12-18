@@ -1,0 +1,98 @@
+.howItWorks {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 80px 24px 95px;
+
+    background: #fff;
+}
+
+.howHeading {
+    margin-bottom: 55px;
+    text-align: center;
+}
+
+.howHeading h2 {
+    margin: 10px 0;
+
+    color: #20243a;
+    font-size: 32px;
+    line-height: 1.35;
+}
+
+.howHeading p {
+    margin: 0;
+
+    color: #74798d;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.stepsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .howItWorks {
+        padding: 65px 24px 75px;
+    }
+
+    .howHeading {
+        margin-bottom: 42px;
+    }
+
+    .howHeading h2 {
+        font-size: 28px;
+    }
+
+    .stepsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .howItWorks {
+        padding: 55px 18px 65px;
+    }
+
+    .howHeading {
+        margin-bottom: 35px;
+    }
+
+    .howHeading h2 {
+        font-size: 24px;
+    }
+
+    .howHeading p {
+        font-size: 14px;
+    }
+
+    .stepsGrid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .howItWorks {
+        padding: 45px 14px 55px;
+    }
+
+    .howHeading h2 {
+        font-size: 22px;
+    }
+
+    .stepsGrid {
+        gap: 14px;
+    }
+}

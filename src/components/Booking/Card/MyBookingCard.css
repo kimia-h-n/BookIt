@@ -1,0 +1,209 @@
+.bookingCard {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 20px;
+
+    background-color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.bookingImage {
+    width: 84px;
+    height: 84px;
+    flex: 0 0 84px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.bookingImage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bookingInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.bookingInfo h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    color: #252b35;
+}
+
+.bookingService {
+    margin: 0 0 10px;
+    font-size: 18px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    color: #252b35;
+}
+
+.bookingMeta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+
+    color: #77808c;
+    font-size: 15px;
+}
+
+.bookingMeta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.metaIcon {
+    flex-shrink: 0;
+    font-size: 17px;
+}
+
+.bookingActions {
+    flex-shrink: 0;
+}
+
+.cancelButton {
+    padding: 9px 16px;
+
+    border: 1px solid #dc5555;
+    border-radius: 10px;
+
+    background-color: #fff;
+    color: #dc4444;
+
+    font-family: inherit;
+    font-size: 15px;
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cancelButton:hover:not(:disabled) {
+    background-color: #dc4444;
+    color: #fff;
+}
+
+.cancelButton.cancelled {
+    background-color: #e5e7eb;
+    color: #6b7280;
+    border-color: #d1d5db;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .bookingCard {
+        gap: 14px;
+        padding: 18px;
+    }
+
+    .bookingImage {
+        width: 76px;
+        height: 76px;
+        flex-basis: 76px;
+    }
+
+    .bookingInfo h3 {
+        font-size: 18px;
+    }
+
+    .bookingService {
+        font-size: 16px;
+    }
+
+    .cancelButton {
+        padding: 8px 13px;
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .bookingCard {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .bookingImage {
+        width: 64px;
+        height: 64px;
+        flex-basis: 64px;
+    }
+
+    .bookingInfo {
+        flex: 1 1 calc(100% - 76px);
+    }
+
+    .bookingInfo h3 {
+        margin-bottom: 5px;
+        font-size: 16px;
+    }
+
+    .bookingService {
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .bookingMeta {
+        gap: 7px 12px;
+        font-size: 12px;
+    }
+
+    .metaIcon {
+        font-size: 14px;
+    }
+
+    .bookingActions {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .cancelButton {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .bookingCard {
+        padding: 12px;
+    }
+
+    .bookingImage {
+        width: 56px;
+        height: 56px;
+        flex-basis: 56px;
+    }
+
+    .bookingInfo {
+        flex-basis: calc(100% - 68px);
+    }
+
+    .bookingInfo h3 {
+        font-size: 15px;
+    }
+
+    .bookingMeta {
+        gap: 6px 10px;
+        font-size: 11px;
+    }
+}

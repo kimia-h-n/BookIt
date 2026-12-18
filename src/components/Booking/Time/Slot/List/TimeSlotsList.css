@@ -1,0 +1,33 @@
+.timeSlotList {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 10px;
+
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 16px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .timeSlotList {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 9px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .timeSlotList {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 14px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .timeSlotList {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

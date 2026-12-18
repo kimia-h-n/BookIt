@@ -1,0 +1,41 @@
+.confirmDialog {
+    width: 90%;
+    max-width: 400px;
+    padding: 24px;
+    border: none;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.confirmDialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.confirmDialog h3 {
+    margin-top: 0;
+}
+
+.confirmDialog p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.dialogActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.dialogActions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.dialogConfirm {
+    background: #dc3545;
+    color: white;
+}

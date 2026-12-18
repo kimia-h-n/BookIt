@@ -1,0 +1,126 @@
+.heroSearch {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    max-width: 650px;
+    min-width: 0;
+    height: 66px;
+    box-sizing: border-box;
+
+    margin: auto;
+    padding: 7px 18px;
+
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 15px 40px rgba(31, 18, 110, 0.2);
+}
+
+.searchIcon {
+    flex-shrink: 0;
+
+    color: #89899b;
+    font-size: 30px;
+}
+
+.heroSearch input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    box-sizing: border-box;
+
+    border: none;
+    outline: none;
+
+    color: #20243a;
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.heroSearch input::placeholder {
+    color: #999bab;
+}
+
+.clearSearch {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 36px;
+    height: 36px;
+    padding: 0;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+    color: #77798a;
+
+    font-family: inherit;
+    font-size: 24px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.clearSearch:hover {
+    background: #f1f1f5;
+    color: #374151;
+}
+
+.clearSearch:focus-visible {
+    outline: 2px solid #5545df;
+    outline-offset: 2px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .heroSearch {
+        max-width: 600px;
+        height: 60px;
+    }
+
+    .searchIcon {
+        font-size: 27px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .heroSearch {
+        height: 54px;
+        gap: 8px;
+        padding: 6px 12px;
+        border-radius: 11px;
+    }
+
+    .searchIcon {
+        font-size: 23px;
+    }
+
+    .heroSearch input {
+        font-size: 16px;
+    }
+
+    .clearSearch {
+        width: 32px;
+        height: 32px;
+        font-size: 21px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .heroSearch {
+        gap: 5px;
+        padding-inline: 9px;
+    }
+
+    .searchIcon {
+        font-size: 21px;
+    }
+}

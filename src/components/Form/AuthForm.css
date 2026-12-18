@@ -1,0 +1,97 @@
+.authForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.formTitle {
+    margin: 0;
+
+    color: #111827;
+    font-size: 23px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.formDescription {
+    margin: -10px 0 5px;
+
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.submitButton {
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+
+    padding: 13px;
+    margin-top: 5px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #4f46e5;
+    color: white;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.submitButton:hover:not(:disabled) {
+    background: #4338ca;
+}
+
+.submitButton:focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 3px;
+}
+
+.submitButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.formError {
+    margin: 0;
+    padding: 10px 12px;
+
+    border-radius: 7px;
+
+    background: #fef2f2;
+    color: #dc2626;
+
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .authForm {
+        gap: 16px;
+    }
+
+    .formTitle {
+        font-size: 21px;
+    }
+
+    .submitButton {
+        min-height: 46px;
+    }
+}
+
+@media (max-width: 360px) {
+    .formTitle {
+        font-size: 19px;
+    }
+}

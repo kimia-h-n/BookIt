@@ -1,0 +1,33 @@
+.bookingPage {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: stretch;
+    gap: 20px;
+
+    width: calc(100% - 40px);
+    max-width: 1030px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    margin: 35px auto;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+    .bookingPage {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+
+        width: calc(100% - 32px);
+        margin: 24px auto;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .bookingPage {
+        width: calc(100% - 24px);
+        gap: 14px;
+        margin: 18px auto;
+    }
+}

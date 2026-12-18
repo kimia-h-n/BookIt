@@ -1,0 +1,256 @@
+.bookingsPage {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    box-sizing: border-box;
+
+    padding: 55px 24px 80px;
+
+    background: #f7f8fc;
+}
+
+.bookingsContainer {
+    width: 100%;
+    max-width: 900px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    margin: 0 auto;
+}
+
+/* Header */
+
+.bookingsHeader {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 35px;
+}
+
+.sectionEyebrow {
+    color: #5545df;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.bookingsHeader h1 {
+    margin: 10px 0;
+
+    color: #20243a;
+    font-size: 32px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    line-height: 1.35;
+
+    overflow-wrap: anywhere;
+}
+
+.bookingsHeader p {
+    margin: 0;
+
+    color: #85899b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.bookingCount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    padding: 9px 15px;
+
+    border-radius: 20px;
+
+    background: #eeecff;
+    color: #5545df;
+
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Loading and Error */
+
+.bookingsMessage {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 30px;
+
+    border: 1px solid #eceef4;
+    border-radius: 14px;
+
+    background: #fff;
+    color: #777d90;
+
+    text-align: center;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.bookingsMessage.error {
+    border-color: #f3d4d4;
+    background: #fff8f8;
+    color: #d34b4b;
+}
+
+/* Empty State */
+
+.bookingsEmptyState {
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+
+    margin: 80px auto;
+    padding: 45px 30px;
+
+    border: 1px solid #eceef4;
+    border-radius: 18px;
+
+    background: #fff;
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(30, 35, 70, 0.04);
+}
+
+.emptyIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+    box-sizing: border-box;
+
+    margin-bottom: 18px;
+
+    border-radius: 50%;
+    background: #eeecff;
+
+    font-size: 28px;
+}
+
+.bookingsEmptyState h2 {
+    margin: 0 0 10px;
+
+    color: #20243a;
+    font-size: 21px;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.bookingsEmptyState p {
+    margin: 0;
+
+    color: #85899b;
+    font-size: 14px;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .bookingsPage {
+        padding: 45px 22px 70px;
+    }
+
+    .bookingsHeader {
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+
+    .bookingsHeader h1 {
+        font-size: 29px;
+    }
+
+    .bookingsEmptyState {
+        margin: 65px auto;
+        padding: 40px 26px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .bookingsPage {
+        padding: 35px 18px 60px;
+    }
+
+    .bookingsHeader {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+
+        margin-bottom: 25px;
+    }
+
+    .bookingsHeader h1 {
+        margin: 8px 0;
+        font-size: 26px;
+    }
+
+    .bookingsHeader p {
+        font-size: 14px;
+    }
+
+    .bookingCount {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .bookingsMessage {
+        padding: 24px 18px;
+        border-radius: 12px;
+        font-size: 14px;
+    }
+
+    .bookingsEmptyState {
+        margin: 45px auto;
+        padding: 35px 20px;
+        border-radius: 15px;
+    }
+
+    .emptyIcon {
+        width: 58px;
+        height: 58px;
+        font-size: 25px;
+    }
+
+    .bookingsEmptyState h2 {
+        font-size: 19px;
+    }
+
+    .bookingsEmptyState p {
+        font-size: 13px;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 360px) {
+    .bookingsPage {
+        padding: 28px 12px 45px;
+    }
+
+    .bookingsHeader h1 {
+        font-size: 23px;
+    }
+
+    .bookingsEmptyState {
+        margin: 35px auto;
+        padding: 28px 15px;
+    }
+
+    .bookingsMessage {
+        padding: 20px 14px;
+    }
+}

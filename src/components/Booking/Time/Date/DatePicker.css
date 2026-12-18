@@ -1,0 +1,63 @@
+.datePicker {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 16px;
+}
+
+.datePicker label {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.datePicker input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 12px 14px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background-color: #fff;
+    color: #1f2937;
+
+    font-family: inherit;
+    font-size: 1rem;
+
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.datePicker input:hover {
+    border-color: #c5c7d6;
+}
+
+.datePicker input:focus {
+    outline: none;
+    border-color: #5545df;
+    box-shadow: 0 0 0 3px rgba(85, 69, 223, 0.12);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .datePicker {
+        gap: 7px;
+        margin-bottom: 14px;
+    }
+
+    .datePicker label {
+        font-size: 0.9rem;
+    }
+
+    .datePicker input {
+        padding: 11px 12px;
+        font-size: 16px;
+    }
+}

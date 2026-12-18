@@ -1,0 +1,62 @@
+.formField {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.formField label {
+    color: #374151;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.formField input {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 12px 13px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+
+    outline: none;
+    background: #fff;
+    color: #111827;
+
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formField input::placeholder {
+    color: #9ca3af;
+}
+
+.formField input:hover:not(:focus) {
+    border-color: #9ca3af;
+}
+
+.formField input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+@media (max-width: 600px) {
+    .formField {
+        gap: 6px;
+    }
+
+    .formField input {
+        padding: 12px;
+        font-size: 16px;
+    }
+}

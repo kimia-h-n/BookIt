@@ -1,0 +1,47 @@
+
+.searchBar {
+    display: block;
+
+    width: 100%;
+    max-width: 520px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 13px 18px;
+
+    font-family: inherit;
+    font-size: 16px;
+    color: #20243a;
+
+    background: #fff;
+    border: 1px solid #e2e4ee;
+    border-radius: 12px;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.searchBar::placeholder {
+    color: #9a9daf;
+}
+
+.searchBar:focus {
+    border-color: #5545df;
+    box-shadow: 0 0 0 3px rgba(85, 69, 223, 0.12);
+}
+
+.searchBar:hover:not(:focus) {
+    border-color: #c5c7d6;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .searchBar {
+        max-width: 100%;
+        padding: 12px 14px;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+}

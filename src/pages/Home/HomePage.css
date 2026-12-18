@@ -1,0 +1,48 @@
+.home {
+    --primary: #5545df;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    color: #20243a;
+    background: #f7f8fc;
+}
+
+.homeExplore {
+    width: 100%;
+    max-width: 1120px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    margin: 0 auto;
+    padding: 24px 24px 90px;
+}
+
+.statusMsg.error {
+    color: #dc2626;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .homeExplore {
+        padding: 24px 20px 75px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .homeExplore {
+        padding: 45px 18px 65px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .homeExplore {
+        padding: 35px 12px 50px;
+    }
+}
