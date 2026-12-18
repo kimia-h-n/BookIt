@@ -2,7 +2,15 @@
 
 A service-booking web app (think salons, clinics, gyms): browse businesses, pick a service, choose a date and time slot, and manage your reservations after signing in.
 
-Built with **React** and **TanStack Query**, in about four and a half days. The focus of this project is not the UI polish. It is **how the frontend is structured**: where state lives, how data moves from the screen to the API and back, and how the app behaves when things go wrong (expired sessions, double bookings, network failures).
+Built with **React** and **TanStack Query**, in about four days. The focus of this project is not the UI polish. It is **how the frontend is structured**: where state lives, how data moves from the screen to the API and back, and how the app behaves when things go wrong (expired sessions, double bookings, network failures).
+
+## Live Demo & Video Walkthrough
+
+- **Live Demo:** [Open BookIt](https://book-it-opal-tau.vercel.app/)
+- **Video Walkthrough:** [Watch the 35-second demo](https://drive.google.com/file/d/1ZCoahm5oKX3_NgW0fyZallxuSG6zp21x/view?usp=sharing)
+
+> **Note:** If company photos do not load in the live demo, enable a VPN and reload the page. The photos are served from Unsplash's CDN, which may not be reachable on some networks.
+
 
 ---
 
@@ -40,7 +48,7 @@ Built with **React** and **TanStack Query**, in about four and a half days. The 
 | **Form state** (selected date/time, input values) | Local `useState` in the component that owns the form | Nobody else needs it |
 
 Components never send requests themselves. Server data reaches them through hooks from `queries/` and `mutations/` (and the session through `AuthContext`), so a component only knows *what* data it wants, not *how* it is fetched.
-
+---
 
 ## How this was built
 
@@ -54,6 +62,7 @@ I'm upfront about where I used AI, because it reflects how I think about the wor
 I'd rather show clearly where the effort went than pretend everything was hand-written.
 
 ---
+
 
 ### Data flow
 
@@ -126,8 +135,6 @@ Company photos are hosted on Unsplash's CDN. A single `CompanyImage` component r
 
 Availability data comes from a small JSON file with three sample days. Those days repeat as templates, so the demo always has bookable slots no matter what today's date is.
 
----
-
 ## Project structure
 
 ```
@@ -135,6 +142,7 @@ api/                      API layer (the seam to a real backend)
   api.js                  endpoint functions + JSDoc types
   http.js                 client: auth, silent refresh, error handling
 data/                     companies and availability JSON
+tests/                    Vitest suites (http client, mock server, date helpers)
 src/
   context/                AuthContext, CompanyContext
   queries/                useQuery hooks (companies, slots, bookings)
@@ -152,6 +160,18 @@ src/
 
 Company photos are from [Unsplash](https://unsplash.com): Barney Goodman (salon), Harold Hisona (dental clinic), Salman Sidheek (gym), Vitaly Gariev (language school), Mustafa Sheikhmouss (garage), Ernesto Samaniego (skin clinic).
 
+## Tests
+
+```bash
+npm test
+```
+
+28 tests with [Vitest](https://vitest.dev), running in about two seconds. They focus on the logic where bugs would hurt most, not on markup:
+
+- **`api/http.js`**: silent refresh after a `401` with a single retry; concurrent failures sharing one refresh call; logout when the refresh is rejected; no refresh loop; network failures turned into readable errors
+- **Mock server**: login and lockout after repeated failures, refresh-token rotation, protected routes, booking validation, `409` on a taken slot (including two simultaneous requests for the last one), idempotent cancel, and users being unable to see or cancel each other's bookings
+- **Date helpers**: formatting, month boundaries, invalid dates
+
 ## Running locally
 
 ```bash
@@ -163,7 +183,7 @@ Then open the URL Vite prints (usually `http://localhost:5173`). No environment 
 
 ## What I'd do next
 
-- Add tests for the `http.js` refresh logic and the booking flow (React Testing Library, plus unit tests for the mock handlers)
+- Add component tests for the booking flow with React Testing Library (current tests cover the API client and mock server, not the UI)
 - Add a protected-route wrapper instead of handling the guest state inside each page
 - Move to TypeScript, starting from the shared API types already described in JSDoc
 - Replace `transport()` with `fetch` against a real backend and move the refresh token to an `httpOnly` cookie
